@@ -57,3 +57,47 @@ def test_oscillator_and_kepler_convergence_and_invariants():
     assert results["kepler_integrability"] == {
         "conservation": (0, 0), "brackets": (0,), "generic_rank": 2,
     }
+
+
+def test_piecewise_independence_with_disjoint_support_is_inconclusive():
+    u, v, pu, pv = sp.symbols("u v pu pv", real=True)
+    system = Hamiltonian(u, (u, v), (pu, pv))
+    bump = sp.exp(-1 / u**2)
+    f = sp.Piecewise((bump, u > 0), (0, True))
+    g = sp.Piecewise((v * bump, u < 0), (0, True))
+    assert system.integrability((f, g)) == {
+        "conservation": (0, 0), "brackets": (0,), "generic_rank": None,
+    }
+
+
+@pytest.mark.parametrize("invalid_key", ["p", "m", "t", "q", "p**2", "unknown"])
+def test_trajectory_rejects_invalid_parameter_keys(invalid_key):
+    q, p, t, m = sp.symbols("q p t m")
+    system = Hamiltonian(p**2 / (2 * m), (q,), (p,), time=t)
+    keys = {"t": t, "q": q, "p**2": p**2, "unknown": sp.Symbol("unknown")}
+    with pytest.raises(ValueError, match="parameter"):
+        system.trajectory([0, 1], [0, 1], parameters={m: 1, keys.get(invalid_key, invalid_key): 0})
+
+
+@pytest.mark.parametrize("value", [sp.oo, sp.nan, sp.I, float("-inf"), "2"])
+def test_trajectory_requires_finite_real_numeric_parameters(value):
+    q, p, m = sp.symbols("q p m")
+    system = Hamiltonian(m * p**2 / 2, (q,), (p,))
+    with pytest.raises(ValueError, match="finite real"):
+        system.trajectory([0, 1], [0, 1], parameters={m: value})
+
+
+@pytest.mark.parametrize("variable", ["q", "p", "t", "unknown"])
+def test_trajectory_rejects_symbolic_parameter_values(variable):
+    q, p, t, m, unknown = sp.symbols("q p t m unknown")
+    system = Hamiltonian(m * p**2 / 2, (q,), (p,), time=t)
+    values = {"q": q, "p": p, "t": t, "unknown": unknown}
+    with pytest.raises(ValueError, match="finite real"):
+        system.trajectory([0, 1], [0, 1], parameters={m: 2 + values[variable]})
+
+
+def test_trajectory_accepts_exact_numeric_parameter():
+    q, p, m = sp.symbols("q p m")
+    system = Hamiltonian(p**2 / (2 * m), (q,), (p,))
+    states = system.trajectory([0, 1], [0, 1], parameters={m: sp.Rational(3, 2)})
+    np.testing.assert_allclose(states[-1], [2 / 3, 1], atol=1e-12)

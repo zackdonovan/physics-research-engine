@@ -24,3 +24,12 @@ Errors are maximum Euclidean phase-space errors on the sample grid. A separate K
 
 - https://arxiv.org/abs/gr-qc/9712019
 - https://arxiv.org/abs/astro-ph/9912320
+
+## 2026-11-28 — PR #1 audit corrections
+
+The [independent audit](https://github.com/zackdonovan/physics-research-engine/pull/1#issuecomment-7243941488) identified two merge blockers. Running the new mechanics regressions against the audited implementation produced 14 failures.
+
+- **Functional independence.** The audit's two smooth Piecewise candidates have disjoint derivative support. The Jacobian has rank at most one at every point, but entrywise symbolic rank returned two. The diagnostic now returns `generic_rank=None` when a candidate or its Jacobian contains Piecewise structure. Conservation residuals and pairwise brackets remain available as symbolic expressions. This diagnostic makes no branch-feasibility claim.
+- **Parameter substitution.** String and expression keys could rewrite the canonical Hamiltonian, and symbolic values could introduce phase or time dependence before differentiation. Trajectories now accept only the Hamiltonian's free parameter symbols, excluding all canonical and time symbols, with provably finite real numeric values. The regressions check rejected input and confirm the analytic free-particle endpoint with a valid exact rational mass.
+
+**Verification.** With the pinned Python 3.12 environment, `python -m pytest -q` passed all 28 tests. `python -m experiments.benchmarks --kerr` reproduced the numerical errors and drifts above, the Kepler rank and conservation checks, the symbolic Schwarzschild results, and both exact Kerr point checks.

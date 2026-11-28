@@ -18,7 +18,7 @@ The test suite includes Kerr. The experiment command also prints the numerical e
 
 ## Hamiltonian mechanics
 
-`Hamiltonian(H, q, p, time=None)` uses canonical phase order `(*q, *p)` and the bracket `{F,G} = Σ(F_q G_p − F_p G_q)`. The conservation residual is `∂F/∂t + {F,H}`. Specify the time symbol for explicitly time-dependent expressions. The Liouville diagnostic reports residuals, pairwise brackets and the generic symbolic Jacobian rank for a supplied set of autonomous integrals. Interpret the rank on the regular phase-space domain with any parameter restrictions applied.
+`Hamiltonian(H, q, p, time=None)` uses canonical phase order `(*q, *p)` and the bracket `{F,G} = Σ(F_q G_p − F_p G_q)`. The conservation residual is `∂F/∂t + {F,H}`. Specify the time symbol for explicitly time-dependent expressions. The Liouville diagnostic reports residuals, pairwise brackets and the generic symbolic Jacobian rank for a supplied set of autonomous integrals. A rank of `None` means the diagnostic is inconclusive for Piecewise integrals or Jacobians. Interpret a numeric rank on the regular phase-space domain with any parameter restrictions applied.
 
 ```python
 import sympy as sp
@@ -31,7 +31,7 @@ assert oscillator.conservation_residual(H) == 0
 states = oscillator.trajectory([1, 0], [0, 0.5, 1])
 ```
 
-Trajectories use adaptive DOP853 with optional numerical parameter substitutions. The solver is intended for finite-time accuracy checks. Long-time studies requiring symplectic integration need a separate method.
+Trajectories use adaptive DOP853. Supply each Hamiltonian parameter by its SymPy symbol with a finite real numeric value. Phase and time symbols are excluded from the parameter mapping. The solver is intended for finite-time accuracy checks. Long-time studies requiring symplectic integration need a separate method.
 
 ## General relativity
 
