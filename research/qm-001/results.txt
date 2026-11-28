@@ -1,0 +1,51 @@
+metric range weight-cap couplings columns rows rank nullity det-mod-65521 pivot-sha256
+square 0 None (2, 3, 0) 4 12 3 1 65515 720cd2fefae6972f3eece3027422b041062fb4aa48d0b135746b85b0b1e689cd
+square 0 None (1, 1, 0) 4 8 2 2 65520 82adb1204a42e9ac5cf590595048a208b7992c71f22bdaa101716f7996b6f404
+square 0 None (2, 3, 5) 4 12 3 1 65515 720cd2fefae6972f3eece3027422b041062fb4aa48d0b135746b85b0b1e689cd
+triangular 0 None (2, 3, 0) 4 18 3 1 65515 720cd2fefae6972f3eece3027422b041062fb4aa48d0b135746b85b0b1e689cd
+triangular 0 None (1, 1, 0) 4 12 2 2 65520 82adb1204a42e9ac5cf590595048a208b7992c71f22bdaa101716f7996b6f404
+triangular 0 None (2, 3, 5) 4 18 3 1 65515 720cd2fefae6972f3eece3027422b041062fb4aa48d0b135746b85b0b1e689cd
+triangular 0 None (2, 2, 5) 4 12 2 2 65512 82adb1204a42e9ac5cf590595048a208b7992c71f22bdaa101716f7996b6f404
+triangular 0 None (1, 1, 1) 4 0 0 4 1 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+triangular 0 None (2, -2, 0) 4 18 3 1 65505 720cd2fefae6972f3eece3027422b041062fb4aa48d0b135746b85b0b1e689cd
+square 1 None (2, 3, 0) 229 1949 227 2 34869 29b2a000536d574ee1d1ae4c66d50d3c9f9894485f3c485b92ec88fa383eaf14
+  outside-range block 225 4 maximum nullity over Q {1: 1576, 2: 148} row degrees
+square 1 None (1, 1, 0) 229 1948 226 3 2 189fa650bcb626482665fbf7eb3b88684562757d2eb83adf21fd7ea933f6d196
+  outside-range block 225 4 maximum nullity over Q {1: 1576, 2: 148} row degrees
+square 1 None (2, 3, 5) 229 2721 227 2 33578 c2717263203e28ad4f00c05669e3592751e25c089a508b7e6e279f9941bff421
+  outside-range block 225 2 maximum nullity over Q {1: 2184, 2: 312} row degrees
+triangular 1 None (2, 3, 0) 85 870 83 2 38644 e12d0b1fe0f6d8cda176e5827365dbfe98ce174096508e9874e8c783b7df3272
+  outside-range block 81 1 maximum nullity over Q {1: 588, 2: 150, 3: 24, 4: 30} row degrees
+triangular 1 None (1, 1, 0) 85 869 82 3 2 bef7685270dd669cfb148074d00e6af2c05544db9414bf238fbc82367b596a03
+  outside-range block 81 1 maximum nullity over Q {1: 588, 2: 150, 3: 24, 4: 30} row degrees
+triangular 1 None (2, 3, 5) 85 1176 83 2 8664 7316b06bd99781d1845ab77e0d6614ec6ab1d1574b1a65413dc4b85c0ff6f903
+  outside-range block 81 1 maximum nullity over Q {1: 756, 2: 216, 3: 72, 4: 54} row degrees
+triangular 1 None (2, 2, 5) 85 1175 82 3 47159 7c550bacac6c311e0373a45c1352d9ee89df7c1ccaac860822f07447bc23541b
+  outside-range block 81 1 maximum nullity over Q {1: 756, 2: 216, 3: 72, 4: 54} row degrees
+triangular 1 None (1, 1, 1) 85 1173 80 5 65520 c1db1cb9510bd1de1e8c1d76a250a88de6535e06cd6e916d5d53814a0d7bae4d
+  outside-range block 81 1 maximum nullity over Q {1: 756, 2: 216, 3: 72, 4: 54} row degrees
+triangular 1 None (2, -2, 0) 85 870 83 2 57230 dd027892fae75d2f9e66d5e5a4f6d9a53933e6120627f04375378e7c2b452ede
+  outside-range block 81 1 maximum nullity over Q {1: 588, 2: 150, 3: 24, 4: 30} row degrees
+square 2 3 (2, 3, 0) 1408 12677 1406 2 58657 f0dc7a1d6e6211bbbd75b88826ce12b62c8600725dc963861581cd11f1284f7e
+square 2 3 (1, 1, 0) 1408 12676 1405 3 4 90b590126a004ed5a1b2d42b0e2ac284137843f971aebf3e3476b04f815c9ecb
+square 2 3 (2, 3, 5) 1408 15477 1406 2 35282 c2cfec6b4783b2881927c03fd033fe7e7a099d557e02b5c195caf6f46a784d81
+triangular 2 None (2, 3, 0) 19201 289143 19199 2 7145 bd2e5c2c16652e9bd82bd83db482820b02ee9f50b3746608c8c617846033f0be
+  outside-range block 19116 1 maximum nullity over Q {1: 201216, 2: 55296, 3: 10752, 4: 2688} row degrees
+  XY growth kernel vector verified over Z; obstruction coefficient 6
+  after singleton elimination 84 rows; components [(18, True), (18, False)]
+triangular 2 None (1, 1, 0) 19201 289142 19198 3 120 1e08cc84258ab2223c099c470041f6969b78b3f7f0de2381254bda03b493ef8a
+  outside-range block 19116 1 maximum nullity over Q {1: 201216, 2: 55296, 3: 10752, 4: 2688} row degrees
+  XY growth kernel vector verified over Z; obstruction coefficient 1
+triangular 2 None (2, 3, 5) 19201 405399 19199 2 1873 2fcaa3c59215a53d83beb4653e477aa0545f479247981f5ea8b81e9952811a45
+  outside-range block 19116 0 maximum nullity over Q {1: 276480, 2: 79488, 3: 24192, 4: 6048} row degrees
+triangular 2 None (2, 2, 5) 19201 405398 19198 3 39818 17ff0e00baf506912558e84884c70a2ddf58413fb63a5f4eb3c48c0fdb49c37d
+  outside-range block 19116 0 maximum nullity over Q {1: 276480, 2: 79488, 3: 24192, 4: 6048} row degrees
+triangular 2 None (1, 1, 1) 19201 405396 19196 5 9965 0a5c77db757028a8c8e2bb513eb2358720974974fa37be8fce60c2edc8b8c323
+  outside-range block 19116 0 maximum nullity over Q {1: 276480, 2: 79488, 3: 24192, 4: 6048} row degrees
+triangular 2 None (2, -2, 0) 19201 289143 19199 2 44249 b444d24a3b7729c53e8309c220819258a1300262246b5305cd44168f109d64e8
+  outside-range block 19116 1 maximum nullity over Q {1: 201216, 2: 55296, 3: 10752, 4: 2688} row degrees
+  XY growth kernel vector verified over Z; obstruction coefficient -4
+triangular 3 3 (2, 3, 0) 3325 45753 3323 2 5171 d0ae792f565442fb40cc26380cc32d05e9e6c21a7ea7cf0493064d72bca322da
+triangular 3 3 (1, 1, 0) 3325 45752 3322 3 16384 d7b77fe8a13627a4fd7140aafe5d1766c7492ffd425bcfa2e18e53058795a896
+triangular 3 3 (2, 3, 5) 3325 54837 3323 2 41273 3b3a30b42b638e79ee1181ff1810cde136afa3d81b28836b8d6870e5b120f31e
+peak_rss_KiB 670660
