@@ -1,0 +1,17 @@
+basis validation square 0 4
+basis validation square 1 229
+basis validation square 2 254209
+basis validation triangular 0 4
+basis validation triangular 1 85
+basis validation triangular 2 19201
+matrix validation 3 ((1, 0), (0, 1), (1, 1)) (2, 3, 0) 64
+matrix validation 4 ((1, 0), (0, 1), (1, 1)) (2, 3, 0) 256
+matrix validation 4 ((1, 0), (0, 1)) (2, 3, 0) 256
+matrix validation 3 ((1, 0), (0, 1), (1, 1)) (1, 1, 0) 64
+matrix validation 4 ((1, 0), (0, 1), (1, 1)) (1, 1, 0) 256
+matrix validation 4 ((1, 0), (0, 1)) (1, 1, 0) 256
+matrix validation 3 ((1, 0), (0, 1), (1, 1)) (2, 3, 5) 64
+matrix validation 4 ((1, 0), (0, 1), (1, 1)) (2, 3, 5) 256
+matrix validation 4 ((1, 0), (0, 1)) (2, 3, 5) 256
+explicit periodic orbit validation 5 (2, 3, 0) 85
+explicit periodic orbit validation 5 (2, 3, 5) 85
