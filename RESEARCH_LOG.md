@@ -81,3 +81,34 @@ The [independent audit](https://github.com/zackdonovan/physics-research-engine/p
 **Exact side finding.** Among the cubic perturbations x²y + εy³/3 with ε ∈ {−1, 2, −3/2, 1/2}, and among four random cubics, only ε = −1 (Hénon–Heiles) has a degree-4 truncated integral whose quadratic part is independent of H₂.
 
 **Inconclusive.** Robustness against near-identities finer than 10⁻⁴⁵ is argued, not measured. The corpus has no vacuous, Piecewise or special-function items.
+
+## 2026-11-30 — ARCH-002: frozen agent-evaluation benchmark and protocol (not run)
+
+**Hypothesis to test later.** Certificate-carrying verification lowers an agent's certified-error rate relative to a strong standalone symbolic and numerical workflow. The test uses budgets matched across Claude and GPT. The protocol, endpoints and analysis are pre-registered in [research/arch-002/PROTOCOL.md](research/arch-002/PROTOCOL.md).
+
+**What was built.**
+
+- *Benchmark (`benchmark/`).* Eight families: hidden integrable systems, approximate invariants, adversarial identities, curvature of conformally flat metrics, finite sums, series coefficients, abstention-required statements and conservation claims. Oracles use exact Fraction arithmetic or formulas independent of the systems under test, and each label is confirmed by a second route.
+- *Splits and freeze.* The dev split has 48 tasks. A frozen manifest pins it. The holdout is generated only from an evaluator secret.
+- *Evaluation (`evaluation/`).* A harness for conditions B, C and D, the pre-registered analysis, provider adapters that are not implemented, and model-free pilots.
+
+**Commands.**
+
+- `python -m benchmark.build --split dev`: 48 tasks, 0 rejected.
+- `python -m pytest -q`: 61 passed.
+- `python -m evaluation.run_dev`
+- `python -m evaluation.run_pilot`
+
+**Results (model-free; harness validation only).**
+
+- *Grading.* Oracle replay scores 48/48 on dev and wrong replay 0/48.
+- *Dev pipeline.* The fixed pipeline scored 39/0/9 (correct/incorrect/abstain) in B and 38/0/10 in C and D.
+- *Public pilot, 80 claim tasks.* The B pipeline made 9 incorrect answers, all tiny-interval `Max` claims. The C pipeline made 0 incorrect answers and abstained 14 times, 9 of them on those `Max` claims, where the kernel lacks support.
+
+**Failed or inconclusive checks during construction.**
+
+- *Mislabeled template.* The first `root_sum` template mislabeled `−1/3` as TRUE. It was rewritten before any build.
+- *Conservation-family sampler.* A first version hung. Generic cubic perturbations of the 1:1 oscillator have no degree-4 truncated integral with a quadratic part independent of H₂. Among the cubics tested, only ε = −1 (Hénon–Heiles) has one, so the generator now uses Hénon–Heiles.
+- *Inexact comparison.* An `nsimplify`-based rational comparison in grading and confirmation reported equal large-denominator rationals as unequal. It would have marked correct finite-sum answers wrong. It was replaced by exact comparison and has a regression test.
+- *Mechanizable families.* Fixed SymPy pipelines solve 39/48 dev tasks, so four of the eight families mainly test computational setup.
+- *Untested hypotheses.* No model was run, and the hypotheses remain untested.

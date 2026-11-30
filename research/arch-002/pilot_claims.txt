@@ -1,0 +1,7 @@
+pilot: 80 tasks, 0 rejected candidates
+B adversarial_identity: {'incorrect': 9, 'correct': 31}
+B conservation_claim: {'correct': 40}
+B by template: [(('Euler beta integral', 'correct'), 5), (('Faulhaber', 'correct'), 3), (('Heegner near-integer', 'correct'), 3), (('Machin formula', 'correct'), 3), (('approximate', 'correct'), 11), (('approximate_but_above_tau', 'correct'), 4), (('exact', 'correct'), 8), (('false', 'correct'), 17), (('negative on a tiny interval', 'incorrect'), 9), (('ninth roots', 'correct'), 2), (('product to sum', 'correct'), 11), (('seventh roots', 'correct'), 2), (('undefined for |v| >= 1, true elsewhere', 'correct'), 2)]
+C adversarial_identity: {'abstain': 14, 'correct': 26}
+C conservation_claim: {'correct': 40}
+C by template: [(('Euler beta integral', 'correct'), 5), (('Faulhaber', 'abstain'), 2), (('Faulhaber', 'correct'), 1), (('Heegner near-integer', 'correct'), 3), (('Machin formula', 'abstain'), 1), (('Machin formula', 'correct'), 2), (('approximate', 'correct'), 11), (('approximate_but_above_tau', 'correct'), 4), (('exact', 'correct'), 8), (('false', 'correct'), 17), (('negative on a tiny interval', 'abstain'), 9), (('ninth roots', 'abstain'), 1), (('ninth roots', 'correct'), 1), (('product to sum', 'correct'), 11), (('seventh roots', 'abstain'), 1), (('seventh roots', 'correct'), 1), (('undefined for |v| >= 1, true elsewhere', 'correct'), 2)]

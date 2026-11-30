@@ -1,3 +1,9 @@
 .venv/
 __pycache__/
 .pytest_cache/
+
+# ARCH-002 holdout is generated only by the evaluator and never committed
+benchmark/data/holdout/
+evaluation/_sandbox_path/
+_sandbox_path/
+research/arch-002/runs/*.jsonl

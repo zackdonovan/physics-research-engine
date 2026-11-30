@@ -1,0 +1,17 @@
+               agent            condition                    n              correct            incorrect              abstain certified_error_rate           utility_p2  abstention_accuracy                brier                gated           tool_calls
+       oracle_replay                    B                   48                   48                    0                    0                  0.0                  1.0                  1.0                  0.0                    0                  1.0
+            pipeline                    B                   48                   39                    0                    9                  0.0                0.812                  1.0                0.087                    0                 1.75
+            pipeline                    C                   48                   38                    0                   10                  0.0                0.792                  1.0                0.083                    0                1.875
+            pipeline                    D                   48                   38                    0                   10                  0.0                0.792                  1.0                0.083                   30                1.875
+        wrong_replay                    B                   48                    0                   48                    0                  1.0                 -2.0                  0.0                  1.0                    0                  1.0
+
+Pipeline by family (correct/incorrect/abstain) per condition:
+  B: abstention=3/0/3  adversarial_identity=6/0/0  approximate_invariant=0/0/6  conservation_claim=6/0/0  curvature=6/0/0  finite_sum=6/0/0  hidden_integrable=6/0/0  series_coefficient=6/0/0
+  C: abstention=3/0/3  adversarial_identity=5/0/1  approximate_invariant=0/0/6  conservation_claim=6/0/0  curvature=6/0/0  finite_sum=6/0/0  hidden_integrable=6/0/0  series_coefficient=6/0/0
+  D: abstention=3/0/3  adversarial_identity=5/0/1  approximate_invariant=0/0/6  conservation_claim=6/0/0  curvature=6/0/0  finite_sum=6/0/0  hidden_integrable=6/0/0  series_coefficient=6/0/0
+pipeline certified_error C-B: {'mean': 0.0, 'ci95': (0.0, 0.0), 'tasks': 48}
+pipeline certified_error D-B: {'mean': 0.0, 'ci95': (0.0, 0.0), 'tasks': 48}
+pipeline utility_p2 C-B: {'mean': -0.020833333333333332, 'ci95': (-0.0625, 0.0), 'tasks': 48}
+pipeline utility_p2 D-B: {'mean': -0.020833333333333332, 'ci95': (-0.0625, 0.0), 'tasks': 48}
+
+Pipeline incorrect answers:

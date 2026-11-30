@@ -1,0 +1,30 @@
+{
+ "benchmark": "ARCH-002",
+ "counts": {
+  "dev": 6,
+  "holdout": 30
+ },
+ "dev_sha256": {
+  "references.jsonl": "6d60415481fa22c3ba2e6e3c40d3c147ba21aa241f7204d73b4ed33b4bba9c94",
+  "tasks.jsonl": "784eab9f51d928476edc8f30c2ff7653c2ba2a0d620037ce9d7ade1e275c4b67"
+ },
+ "families": [
+  "hidden_integrable",
+  "approximate_invariant",
+  "adversarial_identity",
+  "curvature",
+  "finite_sum",
+  "series_coefficient",
+  "abstention",
+  "conservation_claim"
+ ],
+ "holdout_rule": "sha256('arch-002/holdout/' + evaluator_secret + '/' + family + '/' + attempt)",
+ "source_sha256": {
+  "build.py": "9de3e3b00b0226e96b0c6806b5c0d490aad772ddac1dcc209da42e49070af7c6",
+  "confirm.py": "9073ed1b6bc501211ee9087d702e5d0c98e9b6b99c73d3a127a935f34d6de1f7",
+  "families.py": "9cd9b1f4bbd2d60bba6bba64079e3b5b7a2e33ec28220a7b2f006e647e0bd8e5",
+  "grading.py": "1210e00b08fa93a5e25e4ea9d5ca27f7025ec966505fd61a39f0c96b2afc60e2",
+  "polynomials.py": "48272337c8022f917ccf4736eb4d1977f152d9db20405831ce2d1c9c7275751e",
+  "series.py": "1e252b61d5eeec63b3e69004bf872337b16e8d1b0416c16978e9c02779173978"
+ }
+}
