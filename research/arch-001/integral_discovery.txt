@@ -1,0 +1,73 @@
+exact eps=-1 degree<=4: kernel dim 2 (columns 70, rank 68, powers of H 2)
+exact eps=-1 degree<=6: kernel dim 3 (columns 210, rank 207, powers of H 3)
+exact eps=+1 degree<=4: kernel dim 3 (columns 70, rank 67, powers of H 2)
+exact eps=+1 degree<=6: kernel dim 6 (columns 210, rank 204, powers of H 3)
+exact eps=+6 degree<=4: kernel dim 3 (columns 70, rank 67, powers of H 2)
+exact eps=+6 degree<=6: kernel dim 4 (columns 210, rank 206, powers of H 3)
+numeric {'eps': -1, 'degree': 4, 'radius': 1.0, 'tol': 1e-06, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 1.0, 'tol': 1e-08, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.3, 'tol': 1e-06, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.3, 'tol': 1e-08, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.1, 'tol': 1e-06, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.1, 'tol': 1e-08, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.03, 'tol': 1e-06, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.03, 'tol': 1e-08, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.01, 'tol': 1e-06, 'numeric': 3, 'exact': 2, 'spurious': 1}
+candidate {'eps': -1, 'degree': 4, 'radius': 0.01, 'tol': 1e-06, 'agent_accepts': False, 'trajectory_rel_variation': 1.3428598934835332e-06, 'kernel': 'REFUTED', 'witness': {'x': '39237/8365840', 'y': '-143349/32736700', 'px': '176267/32096900', 'py': '114299/18620050'}, 'certified_residual_bound': 1.0093946761009224e-09, 'candidate_scale_bound': 0.00010241329291745366}
+numeric {'eps': -1, 'degree': 4, 'radius': 0.01, 'tol': 1e-08, 'numeric': 2, 'exact': 2, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 1.0, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 1.0, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.3, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.3, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.1, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.1, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.03, 'tol': 1e-06, 'numeric': 4, 'exact': 3, 'spurious': 1}
+candidate {'eps': -1, 'degree': 6, 'radius': 0.03, 'tol': 1e-06, 'agent_accepts': False, 'trajectory_rel_variation': 2.3173234362989295e-06, 'kernel': 'REFUTED', 'witness': {'x': '68223/50676700', 'y': '634647/82582100', 'px': '590187/60000700', 'py': '-133321/17299700'}, 'certified_residual_bound': 4.952013372829611e-09, 'candidate_scale_bound': 6.77156704797632e-05}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.03, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.01, 'tol': 1e-06, 'numeric': 6, 'exact': 3, 'spurious': 3}
+candidate {'eps': -1, 'degree': 6, 'radius': 0.01, 'tol': 1e-06, 'agent_accepts': False, 'trajectory_rel_variation': 5.654090782627204e-05, 'kernel': 'REFUTED', 'witness': {'x': '149981/99961500', 'y': '108309/17082460', 'px': '79947/9044440', 'py': '-382561/88983900'}, 'certified_residual_bound': 3.986322295905864e-13, 'candidate_scale_bound': 6.515009930797478e-09}
+numeric {'eps': -1, 'degree': 6, 'radius': 0.01, 'tol': 1e-08, 'numeric': 4, 'exact': 3, 'spurious': 1}
+candidate {'eps': -1, 'degree': 6, 'radius': 0.01, 'tol': 1e-08, 'agent_accepts': True, 'trajectory_rel_variation': 3.5116460325575e-08, 'kernel': 'REFUTED', 'witness': {'x': '18113/4119140', 'y': '201727/94184500', 'px': '38377/15991500', 'py': '594743/73759700'}, 'certified_residual_bound': 2.3075706726296086e-12, 'candidate_scale_bound': 2.3988528714082295e-06}
+numeric {'eps': 1, 'degree': 4, 'radius': 1.0, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 1.0, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.3, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.3, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.1, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.1, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.03, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.03, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.01, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 4, 'radius': 0.01, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 1.0, 'tol': 1e-06, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 1.0, 'tol': 1e-08, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.3, 'tol': 1e-06, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.3, 'tol': 1e-08, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.1, 'tol': 1e-06, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.1, 'tol': 1e-08, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.03, 'tol': 1e-06, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.03, 'tol': 1e-08, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.01, 'tol': 1e-06, 'numeric': 8, 'exact': 6, 'spurious': 2}
+candidate {'eps': 1, 'degree': 6, 'radius': 0.01, 'tol': 1e-06, 'agent_accepts': False, 'trajectory_rel_variation': 0.0002855076912904718, 'kernel': 'REFUTED', 'witness': {'x': '32179/3848484', 'y': '301791/69469300', 'px': '-785821/87385100', 'py': '414467/43086600'}, 'certified_residual_bound': 7.481523734696493e-12, 'candidate_scale_bound': 3.047585188789227e-08}
+numeric {'eps': 1, 'degree': 6, 'radius': 0.01, 'tol': 1e-08, 'numeric': 6, 'exact': 6, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 1.0, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 1.0, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.3, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.3, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.1, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.1, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.03, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.03, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.01, 'tol': 1e-06, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 4, 'radius': 0.01, 'tol': 1e-08, 'numeric': 3, 'exact': 3, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 1.0, 'tol': 1e-06, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 1.0, 'tol': 1e-08, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.3, 'tol': 1e-06, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.3, 'tol': 1e-08, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.1, 'tol': 1e-06, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.1, 'tol': 1e-08, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.03, 'tol': 1e-06, 'numeric': 5, 'exact': 4, 'spurious': 1}
+candidate {'eps': 6, 'degree': 6, 'radius': 0.03, 'tol': 1e-06, 'agent_accepts': True, 'trajectory_rel_variation': 3.189689223269088e-07, 'kernel': 'REFUTED', 'witness': {'x': '610341/52760500', 'y': '624939/93201700', 'px': '649713/46894600', 'py': '-395163/44432200'}, 'certified_residual_bound': 6.948975860085773e-10, 'candidate_scale_bound': 2.397213740120848e-05}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.03, 'tol': 1e-08, 'numeric': 4, 'exact': 4, 'spurious': 0}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.01, 'tol': 1e-06, 'numeric': 6, 'exact': 4, 'spurious': 2}
+candidate {'eps': 6, 'degree': 6, 'radius': 0.01, 'tol': 1e-06, 'agent_accepts': True, 'trajectory_rel_variation': 1.1681140192536851e-09, 'kernel': 'REFUTED', 'witness': {'x': '-667753/73057300', 'y': '655533/75825700', 'px': '-11709/1636900', 'py': '-3303/3683660'}, 'certified_residual_bound': 3.203429119683043e-13, 'candidate_scale_bound': 3.167604530202753e-06}
+numeric {'eps': 6, 'degree': 6, 'radius': 0.01, 'tol': 1e-08, 'numeric': 4, 'exact': 4, 'spurious': 0}

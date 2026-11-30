@@ -33,3 +33,51 @@ The [independent audit](https://github.com/zackdonovan/physics-research-engine/p
 - **Parameter substitution.** String and expression keys could rewrite the canonical Hamiltonian, and symbolic values could introduce phase or time dependence before differentiation. Trajectories now accept only the Hamiltonian's free parameter symbols, excluding all canonical and time symbols, with provably finite real numeric values. The regressions check rejected input and confirm the analytic free-particle endpoint with a valid exact rational mass.
 
 **Verification.** With the pinned Python 3.12 environment, `python -m pytest -q` passed all 28 tests. `python -m experiments.benchmarks --kerr` reproduced the numerical errors and drifts above, the Kepler rank and conservation checks, the symbolic Schwarzschild results, and both exact Kerr point checks.
+
+## 2026-11-30 — ARCH-001: certificate-carrying verdicts (branch `claude/research-architecture`)
+
+**Hypothesis.** AI tool-use verification fails mainly because outcomes are two-valued and uncertified. Three-valued verdicts carrying certificates should remove false certifications at a bounded cost in decisiveness, and should stop false discoveries in a generate-and-verify loop. The full write-up is in [research/arch-001/REPORT.md](research/arch-001/REPORT.md).
+
+**Commands.** `python -m experiments.verifier_benchmark --seed {20261130,1,2}`, `python -m experiments.kernel_ablation`, `python -m experiments.integral_discovery`, `python -m pytest -q` (39 passed), and `python -m experiments.benchmarks --kerr` (reproduced every value of the 2026-11-28 baseline).
+
+**Results.**
+
+- *Numerical evidence.* On 389 labeled claims per seed, the kernel (`verification/kernel.py`) made 0 false certifications and 0 false rejections on every seed. It refuted all 177 false claims with interval-certified rational witnesses, proved 192 of 212 true claims and returned SUPPORTED for the other 20 (all atan identities).
+- *Baselines.* Numerical agent checks falsely certified 40–46 of 177 claims (float spot checks) and 21 of 177 (30-digit relative tolerance). `simplify==0` made 0 false certifications but 26–27 false rejections, with no witnesses.
+- *Ablation.* Branch-locus-guided falsification is necessary for regional failures: 20/20 refuted, against 0/20 with 24 random points and 1/20 with 240.
+- *Exact results.* The kernel of {·,H} over QQ is spanned by 1, H and H² for Hénon–Heiles (ε = −1) at degree ≤ 6, which certifies that no other polynomial integral of degree ≤ 6 exists. Dimensions are 3 and 6 for ε = 1, and 3 and 4 for ε = 6, at degree ≤ 4 and ≤ 6 respectively.
+- *Discovery loop.* SVD discovery found spurious integrals at radius ≤ 0.03, including in the integrable controls. A trajectory check accepted 3 of 7 candidates. The kernel refuted all 7 with witnesses and gave certified residual bounds, which reclassify them as approximate (Birkhoff-type) invariants.
+
+**Failed or inconclusive checks.**
+
+- The first kernel did not relate trig arguments with constant phase offsets: 18, 16 and 14 of 20 multi-angle identities proved, depending on seed. A first fix still missed integer offsets. Both are now fixed with regression tests.
+- B1 shows no false certifications, so the kernel's soundness advantage over symbolic simplification alone is not demonstrated. The measured advantage is over the numerical fallbacks agents add, plus witnesses and zero false rejections.
+- Identities that rely on atan, asin or log relations remain unproved (SUPPORTED).
+- The corpus mix is synthetic, so results are reported per family.
+- No language model was run, because no additional API charges were allowed. A pre-registered model-in-the-loop comparison is described in the report.
+
+## 2026-11-30 — ARCH-001 audit (second pass)
+
+**Hypothesis.** The certificate kernel's verdicts are sound under the stated semantics, and the benchmark does not disadvantage the baselines artificially.
+
+**Commands.**
+
+- `python -m pytest -q` (43 passed)
+- `python -m experiments.verifier_benchmark --seed {20261130,1,2}`
+- `python -m experiments.kernel_ablation`
+- `python -m experiments.integral_discovery`
+- `python -m experiments.integral_certificates`
+
+**Results.**
+
+- *Soundness defect, now fixed.* REFUTED had been certified from the auto-simplified difference. This refuted vacuously true claims such as `sqrt(x−6)+1 == sqrt(x−6)` on (−5, 5). Witnesses now need separate real enclosures of both sides and exact membership in the open box.
+- *Proof checking.* Gröbner proofs now check an exact cofactor identity.
+- *Exact certificates.* The integral certificates (a nonsingular minor plus independent null vectors) were exported for ε ∈ {−1, 1, 6} and d ∈ {4, 6}. An independent Fraction-arithmetic checker passes all six.
+- *Corpus rerun.* The kernel's results are unchanged: 0 false certifications, 0 false rejections, 192 PROVED and 20 SUPPORTED.
+- *Stronger baselines.* B5 (60 digits, 100 points, absolute and relative tolerance 1e-45) falsely certified 19–20 of 177, all of them regional failures. B6 (B5 on the kernel's guided points, no certificates) made 0 false certifications and 0 false rejections and accepted all 212 true claims.
+
+**Interpretation.** On this corpus the empirical gain is explained by the falsification strategy, not by certificates. The value of certificates is formal: PROVED versus SUPPORTED, and independence from tolerances. It is not measured here.
+
+**Exact side finding.** Among the cubic perturbations x²y + εy³/3 with ε ∈ {−1, 2, −3/2, 1/2}, and among four random cubics, only ε = −1 (Hénon–Heiles) has a degree-4 truncated integral whose quadratic part is independent of H₂.
+
+**Inconclusive.** Robustness against near-identities finer than 10⁻⁴⁵ is argued, not measured. The corpus has no vacuous, Piecewise or special-function items.

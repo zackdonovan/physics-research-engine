@@ -1,0 +1,14 @@
+family                       n     guided   random24  random240
+f_branch_asin               20         20         20         20
+f_branch_atan               20         20         20         20
+f_branch_sqrt               20         20         20         20
+f_constant_coincidence       8          8          8          8
+f_factor_slip               20         20         20         20
+f_near_coefficient          20         20         20         20
+f_physics_conservation       4          4          4          4
+f_physics_curvature          4          4          4          4
+f_physics_kinematics         1          1          1          1
+f_regional_abs              20         20          0          1
+f_sign_slip                 20         20         20         20
+f_truncated_series          20         20         20         20
+total                      177        177        157        158

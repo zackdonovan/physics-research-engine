@@ -55,6 +55,21 @@ assert sphere.scalar == 2
 assert sphere.kretschmann == 4
 ```
 
+## Certificate-carrying verification
+
+`verification.kernel.verify(Claim(lhs, rhs, domain))` checks an equation on an open rational box and returns a typed verdict instead of a boolean. `PROVED` carries an algebraic certificate. The certificate comes from a Gröbner reduction after atoms are replaced by symbols with valid relations, or from a minimal polynomial for closed-form algebraic numbers. `REFUTED` carries an exact rational witness inside the domain and an outward-rounded interval excluding zero. `SUPPORTED` means high-precision numerical agreement without a proof. `UNDECIDED` and `INCONSISTENT` are reported, not resolved. The falsification search samples random points, points near each face of the box, and both sides of branch loci (arguments of `Abs`, roots and logarithms, and denominators inside functions).
+
+```python
+import sympy as sp
+from verification.kernel import Claim, verify
+
+x = sp.Symbol("x", real=True)
+verdict = verify(Claim(sp.sqrt(x**2), x, {x: (-5, 5)}))
+assert verdict.status == "REFUTED"   # verdict.witness holds the rational point
+```
+
+`python -m experiments.verifier_benchmark` compares the kernel with four two-valued baselines on a labeled corpus. `python -m experiments.integral_discovery` compares exact and numerical discovery of polynomial first integrals for generalized Hénon–Heiles systems. See [research/arch-001/REPORT.md](research/arch-001/REPORT.md).
+
 ## Validation scope
 
 | Benchmark | Comparison |

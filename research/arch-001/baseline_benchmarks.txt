@@ -1,0 +1,12 @@
+oscillator_error {1e-05: 1.8847776549107418e-05, 1e-07: 1.895387014503343e-07, 1e-09: 1.9547755557874556e-09}
+kepler_error {1e-05: 0.0003496540187822036, 1e-07: 9.791168122678041e-06, 1e-09: 8.553946138086549e-08}
+kepler_energy_drift 8.42877989626345e-11
+kepler_angular_momentum_drift 1.3975887114270336e-10
+kepler_integrability {'conservation': (0, 0), 'brackets': (0,), 'generic_rank': 2}
+runge_lenz_residuals (0, 0)
+Schwarzschild Ricci Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Schwarzschild Kretschmann 48*M**2/r**6
+Kerr point 1 Ricci Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Kerr point 1 Kretschmann residual 0
+Kerr point 2 Ricci Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+Kerr point 2 Kretschmann residual 0

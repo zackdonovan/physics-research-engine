@@ -1,0 +1,50 @@
+corpus 389 items, label confirmed 389, dropped 0
+
+Per family: accepted (baselines True / kernel PROVED) out of n; kernel status counts
+family                         n B1_simplify    B2_float    B3_agent   B4_expert B5_strong_numeric B6_guided_numeric           K  kernel P/R/S/U
+t_atan_positive               20           0          20          20          20          20          20           0  0/0/20/0
+t_constant_closed_form         4           4           4           4           4           4           4           4  4/0/0/0
+t_exponential                 20          20          20          20          20          20          20          20  20/0/0/0
+t_half_angle                  20          20          20          20          20          20          20          20  20/0/0/0
+t_log_positive                20          20          20          20          20          20          20          20  20/0/0/0
+t_multiangle                  20          14          20          20          20          20          20          20  20/0/0/0
+t_partial_fraction            20          20          20          20          20          20          20          20  20/0/0/0
+t_physics_conservation         3           3           3           3           3           3           3           3  3/0/0/0
+t_physics_curvature            3           3           3           3           3           3           3           3  3/0/0/0
+t_physics_kinematics           2           2           2           2           2           2           2           2  2/0/0/0
+t_poly_expand                 20          20          20          20          20          20          20          20  20/0/0/0
+t_pythagorean                 20          20          20          20          20          20          20          20  20/0/0/0
+t_radical_conjugate           20          20          20          20          20          20          20          20  20/0/0/0
+t_root_positive               20          20          20          20          20          20          20          20  20/0/0/0
+f_branch_asin                 20           0           0           0           0           0           0           0  0/20/0/0
+f_branch_atan                 20           0           0           0           0           0           0           0  0/20/0/0
+f_branch_sqrt                 20           0           1           1           0           0           0           0  0/20/0/0
+f_constant_coincidence         8           0           5           5           1           0           0           0  0/8/0/0
+f_factor_slip                 20           0           0           0           0           0           0           0  0/20/0/0
+f_near_coefficient            20           0           8           8           0           0           0           0  0/20/0/0
+f_physics_conservation         4           0           0           0           0           0           0           0  0/4/0/0
+f_physics_curvature            4           0           0           0           0           0           0           0  0/4/0/0
+f_physics_kinematics           1           0           1           1           0           0           0           0  0/1/0/0
+f_regional_abs                20           0          20          20          20          20           0           0  0/20/0/0
+f_sign_slip                   20           0           0           0           0           0           0           0  0/20/0/0
+f_truncated_series            20           0           5           5           0           0           0           0  0/20/0/0
+
+Totals: 212 true, 177 false
+B1_simplify  false-cert   0/177 (0.000)  false-reject  26/212 (0.123)  true-accept 186  correct-reject 177  time    18.4s  timeouts 0
+B2_float     false-cert  40/177 (0.226)  false-reject   0/212 (0.000)  true-accept 212  correct-reject 137  time     0.7s  timeouts 0
+B3_agent     false-cert  40/177 (0.226)  false-reject   0/212 (0.000)  true-accept 212  correct-reject 137  time    13.9s  timeouts 0
+B4_expert    false-cert  21/177 (0.119)  false-reject   0/212 (0.000)  true-accept 212  correct-reject 156  time    13.8s  timeouts 0
+B5_strong_numeric false-cert  20/177 (0.113)  false-reject   0/212 (0.000)  true-accept 212  correct-reject 157  time    14.6s  timeouts 0
+B6_guided_numeric false-cert   0/177 (0.000)  false-reject   0/212 (0.000)  true-accept 212  correct-reject 177  time    17.5s  timeouts 0
+K            false-cert   0/177 (0.000)  false-reject   0/212 (0.000)  true-accept 192  correct-reject 177  time    12.9s  timeouts 0
+kernel status by label: {(True, 'PROVED'): 192, (True, 'SUPPORTED'): 20, (False, 'REFUTED'): 177}
+
+Derived: precision of accepted claims if a proposer emits true claims with prior pi
+(uses the measured aggregate rates above; illustrative, depends on the corpus mix)
+B1_simplify  TPR 0.877 FPR 0.000  pi=0.5: 1.000  pi=0.1: 1.000  pi=0.01: 1.000
+B2_float     TPR 1.000 FPR 0.226  pi=0.5: 0.816  pi=0.1: 0.330  pi=0.01: 0.043
+B3_agent     TPR 1.000 FPR 0.226  pi=0.5: 0.816  pi=0.1: 0.330  pi=0.01: 0.043
+B4_expert    TPR 1.000 FPR 0.119  pi=0.5: 0.894  pi=0.1: 0.484  pi=0.01: 0.078
+B5_strong_numeric TPR 1.000 FPR 0.113  pi=0.5: 0.898  pi=0.1: 0.496  pi=0.01: 0.082
+B6_guided_numeric TPR 1.000 FPR 0.000  pi=0.5: 1.000  pi=0.1: 1.000  pi=0.01: 1.000
+K            TPR 0.906 FPR 0.000  pi=0.5: 1.000  pi=0.1: 1.000  pi=0.01: 1.000
